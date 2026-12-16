@@ -75,6 +75,16 @@
   },
   {
     "beta": "",
+    "name": "Just Playlistin'",
+    "subtitle": "musical scrapbook",
+    "description": "annotated playlist archives",
+    "picture": "",
+    "subs": "last.fm, organizeyourmusic",
+    "category": "entertainment",
+    "tags": "music, history, nostalgia"
+  },
+  {
+    "beta": "",
     "name": "Wallet Watcher",
     "subtitle": "expense reporting",
     "description": "personal finance visualizers",
@@ -138,7 +148,8 @@
 
                 projectDiv.onclick = () => window.open('https://coderystal.github.io/' + project.beta, '_blank')
             } else {
-                projectDiv.append(createElement("h4", "Coming soon(ish)..."))
+                projectDiv.append(createElement("b", "Coming soon(ish)..."))
+                projectDiv.append(createElement("br"))
             }
 
             projectDiv.appendChild(createElement("span", project.category + (project.beta ? " - " + project.beta: "")+ ": " + project.subtitle + "<br>" + project.description))
